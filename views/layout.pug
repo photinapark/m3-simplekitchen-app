@@ -1,0 +1,27 @@
+doctype html
+html
+  head
+    title= title
+    link(rel='stylesheet', href='/css/bootstrap.min.css')
+    link(rel='stylesheet', href='/css/styles.css')
+    link(href='https://fonts.googleapis.com/css2?family=Sacramento&display=swap', rel='stylesheet')
+
+  body
+    header
+      nav
+        a(href='/') Home
+        |  | 
+        a(href='#') Blog
+        a.register-link(href='/register') Register
+
+    main
+      section.intro
+        h2 Simple Kitchen
+        p Simple & Comforting
+        p Recipes All Year Round
+
+      section.content
+        block content
+
+    footer
+      p © Copyright 2021
