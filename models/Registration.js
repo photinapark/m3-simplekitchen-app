@@ -9,6 +9,13 @@ const registrationSchema = new mongoose.Schema({
     type: String,
     trim: true,
   },
+  username: {
+    type: String,
+    trim: true,
+  },
+  password: {
+    type: String,
+  },
 });
 
 module.exports = mongoose.model('Registration', registrationSchema);

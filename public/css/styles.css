@@ -4,21 +4,29 @@ nav {
   font-size: 1em;
   font-font-weight: bold;
   float: left;
+  width: 100%;
 }
 nav ul {
   list-style-type: none;
 }
 nav ul li {
   float: left;
+}
+nav ul li.register-link {
+  float: right;
+}
+nav ul li {
   margin: 0 5px 0 0;
-  color: white;
+  color: rgb(255, 255, 255);
 }
 nav ul li a {
   text-decoration: none;
-  color: white;
 }
 nav ul li a:hover {
   text-decoration: underline;
+}
+nav ul li a {
+  color: rgb(255, 255, 255);
 }
 
 /* Variables */
@@ -29,7 +37,7 @@ html {
 
 body {
   font-family: Arial, Helvetica, Sans-Serif;
-  background: #daaa0e;
+  background: rgb(218, 170, 14);
 }
 
 header {
@@ -39,7 +47,7 @@ header {
 }
 
 main {
-  background: white;
+  background: rgb(255, 255, 255);
   width: 1350px;
   min-height: 535px;
   padding: 1.5%;
@@ -56,13 +64,13 @@ main #intro-text {
   width: 550px;
   height: 407px;
   float: left;
-  background: #d4d5d8;
+  background: rgb(212, 213, 216);
   text-align: center;
   padding-top: 8em;
 }
 main #intro-text h3 {
   font-size: 2em;
-  color: #313130;
+  color: rgb(49, 49, 48);
 }
 main #intro-text span {
   font-family: "Sacramento", cursive;
@@ -77,132 +85,20 @@ footer {
 }
 
 button, .submit-buttton {
-  color: white;
+  color: rgb(255, 255, 255);
   width: 100px;
   height: 40px;
-  background: #daaa0e;
+  background: rgb(218, 170, 14);
   margin-top: 2em;
 }
 
 .submit-buttton {
-  border: 1px #313130;
+  border: 1px rgb(49, 49, 48);
+}
+
+#register-content {
+  display: flow-root;
+  padding: 30px;
 }
 
 /*# sourceMappingURL=styles.css.map */
-
-header, footer {
-  background-color: #daaa0e;
-  padding: 20px 30px;
-}
-
-header a {
-  color: white;
-  margin-right: 15px;
-}
-
-main {
-  display: flex;
-  background-color: white;
-  padding: 15px;
-  min-height: 400px;
-}
-
-.intro {
-  width: 40%;
-  background-color: #d3d3d3;
-  text-align: center;
-  padding: 100px 20px;
-}
-
-.content {
-  width: 60%;
-  padding: 50px;
-}
-
-header nav {
-  display: flex;
-  align-items: center;
-}
-
-header nav a:last-child {
-  margin-left: auto;
-}
-
-.intro h2 {
-  font-family: 'Sacramento', cursive;
-  font-size: 36px;
-}
-
-.register-link {
-  margin-left: auto;
-}
-
-.content h3 {
-  font-size: 24px;
-  font-weight: bold;
-  margin-bottom: 30px;
-}
-
-.form-registration input[type="submit"] {
-  background-color: #e0ad00;
-  border: none;
-  border-radius: 0;
-  color: white;
-}
-
-header nav {
-  float: none;
-  display: flex;
-  align-items: center;
-  width: 100%;
-}
-
-header nav .register-link {
-  margin-left: auto;
-}
-
-.content {
-  width: 60%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  padding: 80px 30px;
-}
-
-.content form {
-  width: 65%;
-}
-
-.content h3 {
-  width: 65%;
-  text-align: left;
-}
-
-header nav {
-  float: none;
-  display: flex;
-  align-items: center;
-  width: 100%;
-}
-
-header nav .register-link {
-  margin-left: auto;
-  color: white;
-  text-decoration: none;
-}
-
-.registration-box {
-  width: 65%;
-}
-
-.registration-box h3,
-.registration-box form,
-.registration-box .my-errors {
-  width: 100%;
-}
-
-.registration-box .my-errors {
-  color: red;
-  padding-left: 20px;
-  margin-bottom: 20px;
-}

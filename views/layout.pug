@@ -9,19 +9,25 @@ html
   body
     header
       nav
-        a(href='/') Home
-        |  | 
-        a(href='#') Blog
-        a.register-link(href='/register') Register
+        ul
+          li
+            a(href='/') Home
+          li |
+          li
+            a(href='#') Blog
+          li.register-link
+            a(href='/register') Register
 
     main
-      section.intro
-        h2 Simple Kitchen
-        p Simple & Comforting
-        p Recipes All Year Round
+      section#intro-text
+        span Simple Kitchen
+        h3
+          | Simple & Comforting
+          br
+          | Recipes All Year Round
 
-      section.content
+      section#register-content
         block content
 
     footer
-      p © Copyright 2021
+      | © Copyright 2022

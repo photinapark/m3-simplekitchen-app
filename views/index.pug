@@ -3,13 +3,15 @@ extends layout
 block content
 
     if registrations.length
-        table.listing-table.table-dark.table-striped
+        table.listing-table.table.table-dark.table-striped
             tr
                 th Name
                 th Email
+                th Username
             each registration in registrations
                 tr
                     td= registration.name
                     td= registration.email
+                    td= registration.username
     else
         p No registrations yet :(
